@@ -1,0 +1,6 @@
+{
+  "name": "Northbrook Academy",
+  "description": "A school management portal for classes, daily attendance, assignments, grading, student records, and campus announcements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
